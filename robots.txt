@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lukazdourado-boop.github.io/talk-com-moni/sitemap.xml
