@@ -150,8 +150,17 @@ footer .legal{grid-column:1/-1;font-size:.78rem;opacity:.85;border-top:1px solid
 .sticky{display:none}
 @media(max-width:900px){
  nav.menu a:not(.btn){display:none}
- .hero .wrap{padding-top:34px}
- .hero .photo img{max-width:260px}
+ .hero .wrap{padding-top:22px;padding-bottom:44px;gap:22px}
+ .hero .photo{order:-1;width:100%;display:flex;justify-content:center}
+ .hero .photo picture{display:block;width:min(74vw,300px)}
+ .hero .photo img{max-width:none;width:100%;aspect-ratio:4/4.7;object-fit:cover;object-position:50% 14%;border-radius:22px}
+ .badge{left:50%;transform:translateX(-50%);bottom:-14px;white-space:nowrap}
+ .hero .photo{padding-bottom:10px}
+ .hero h1{font-size:2.3rem;text-align:center}
+ .hero .wrap>div:first-child{text-align:center}
+ .hero p.lead{margin-left:auto;margin-right:auto}
+ .hero .stats{justify-content:center}
+ .card-i{text-align:left}
  .cards{grid-template-columns:1fr 1fr}
  .hero .wrap,.grid2,.grid3,.days,.tickets,.posts,footer .wrap,.speakers{grid-template-columns:minmax(0,1fr)}
  .btn.lg{padding:18px 20px;font-size:.92rem;width:100%}
